@@ -1,0 +1,8 @@
+{
+  "name": "cancellation-workflow",
+  "purpose": { "value": "Coordinates cancellation, refund obligation, and notification", "origin": "declared" },
+  "publicContracts": { "value": ["ReferenceApplication"], "origin": "derived" },
+  "dependencies": { "value": ["orders/public", "payments/public", "notifications/public"], "origin": "derived" },
+  "effects": { "value": { "writes": ["Order", "RefundObligation", "Notification"], "calls": ["RefundProvider"] }, "origin": "verified", "assurance": "architecture-check" },
+  "proof": { "command": "npm test", "establishes": ["workflow invariants and local contract behavior"], "doesNotEstablish": ["unknown external consumer compatibility", "production provider delivery"] }
+}

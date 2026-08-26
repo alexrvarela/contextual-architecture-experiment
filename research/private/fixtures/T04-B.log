@@ -1,0 +1,5 @@
+trace=tr-881 context=cancellation operation=cancel order=ord-204 result=cancelled at=2026-01-14T10:03:11.000Z
+trace=tr-881 context=payments operation=refund-submit order=ord-204 attempt=1 result=provider_timeout at=2026-01-14T10:03:11.041Z
+trace=tr-881 context=payments operation=refund-retry order=ord-204 selected=false state=submitted at=2026-01-14T10:08:11.000Z
+trace=tr-881 context=reconciliation operation=compare order=ord-204 cancelled=true provider_refund=false at=2026-01-14T10:10:00.000Z
+

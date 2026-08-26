@@ -1,0 +1,7 @@
+{
+  "generated": true,
+  "source": "src/contexts/*/context.json",
+  "generator": "npm run context:generate",
+  "contexts": ["orders", "payments", "notifications", "cancellation-workflow"]
+}
+

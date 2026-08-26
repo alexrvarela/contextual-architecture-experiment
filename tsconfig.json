@@ -12,6 +12,6 @@
     "rootDir": ".",
     "resolveJsonModule": true
   },
-  "include": ["apparatus/**/*.ts", "reference/**/*.ts", "tests/**/*.ts"]
+  "include": ["apparatus/**/*.ts", "reference/**/*.ts", "tests/**/*.ts"],
+  "exclude": ["reference/visible-tests/**/*.ts"]
 }
-

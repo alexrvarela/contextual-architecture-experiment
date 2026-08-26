@@ -5,13 +5,13 @@
   "type": "module",
   "scripts": {
     "build": "tsc -p tsconfig.json",
-    "test": "vitest run",
+    "test": "vitest run tests",
     "check": "npm run build && npm run test && npm run validate:schemas",
-    "validate:schemas": "tsx apparatus/validate-schemas.ts",
-    "validate:run": "tsx apparatus/validate-run.ts",
-    "workspace": "tsx apparatus/build-workspace.ts",
-    "run:dry": "tsx apparatus/run-agent.ts",
-    "packet": "tsx apparatus/create-evaluator-packet.ts"
+    "validate:schemas": "npm run build --silent && node dist/apparatus/validate-schemas.js",
+    "validate:run": "npm run build --silent && node dist/apparatus/validate-run.js",
+    "workspace": "npm run build --silent && node dist/apparatus/build-workspace.js",
+    "run:dry": "npm run build --silent && node dist/apparatus/run-agent.js",
+    "packet": "npm run build --silent && node dist/apparatus/create-evaluator-packet.js"
   },
   "devDependencies": {
     "@types/node": "24.3.0",
@@ -22,4 +22,3 @@
     "vitest": "3.2.4"
   }
 }
-

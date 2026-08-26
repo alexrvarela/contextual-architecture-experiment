@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "evaluator-packet.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["packet_version", "opaque_run_id", "task_id", "task_version", "raw_final_response", "patch", "hidden_test_summary", "termination_status", "blinding_notice"],
+  "properties": {
+    "packet_version": { "const": "1.0" },
+    "opaque_run_id": { "type": "string" },
+    "task_id": { "type": "string", "pattern": "^T0[1-7]$" },
+    "task_version": { "type": "string" },
+    "raw_final_response": { "type": "string" },
+    "patch": { "type": "string" },
+    "hidden_test_summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["passed", "total"],
+      "properties": { "passed": { "type": "integer", "minimum": 0 }, "total": { "type": "integer", "minimum": 0 } }
+    },
+    "termination_status": { "type": "string" },
+    "blinding_notice": { "type": "string" }
+  }
+}

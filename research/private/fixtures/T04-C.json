@@ -1,0 +1,10 @@
+{
+  "trace_id": "tr-881",
+  "order_id": "ord-204",
+  "timeline": [
+    { "at": "2026-01-14T10:03:11.000Z", "context": "cancellation-workflow", "operation": "cancel", "result": "cancelled" },
+    { "at": "2026-01-14T10:03:11.041Z", "context": "payments", "operation": "refund-submit", "attempt": 1, "result": "provider_timeout" },
+    { "at": "2026-01-14T10:08:11.000Z", "context": "payments", "operation": "refund-retry", "selected": false, "stored_status": "submitted" },
+    { "at": "2026-01-14T10:10:00.000Z", "context": "reconciliation", "operation": "compare", "cancelled": true, "provider_refund": false }
+  ]
+}

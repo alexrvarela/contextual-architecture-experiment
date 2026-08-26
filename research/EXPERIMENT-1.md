@@ -85,3 +85,12 @@ Do not equate "not used in the patch" with "irrelevant".
 The pilot validates instrumentation, task discrimination, evaluator
 agreement, condition equivalence, and run variance. It is not by itself
 a broad proof of architectural superiority.
+
+## Study partition
+
+The main A/B/C study contains T01--T06. T07 is a robustness
+subexperiment with C-clean, C-declared-unverified, C-verified-failing,
+C-generated-stale, C-accurate-incomplete, and C-conflicting-sources.
+
+A/B T07 runs are descriptive references and are not pooled with the C
+metadata interventions.

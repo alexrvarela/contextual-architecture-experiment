@@ -1,0 +1,7 @@
+{
+  "name": "notifications",
+  "purpose": { "value": "Publishes latest persisted cancellation outcome", "origin": "declared" },
+  "publicContracts": { "value": ["NotificationsCapability"], "origin": "derived" },
+  "effects": { "value": { "writes": ["Notification"] }, "origin": "derived", "assurance": "capability-bounded" },
+  "proof": { "command": "npm test", "establishes": ["notification outcome semantics"], "doesNotEstablish": ["external message delivery"] }
+}

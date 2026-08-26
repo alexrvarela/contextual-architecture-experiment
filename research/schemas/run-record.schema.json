@@ -6,6 +6,7 @@
   "required": [
     "experiment",
     "agent",
+    "inputs",
     "run",
     "evaluation"
   ],
@@ -22,8 +23,7 @@
         "task_version",
         "evaluator_version",
         "runner_version",
-        "hidden_test_suite_version",
-        "prompt_digest"
+        "hidden_test_suite_version"
       ],
       "properties": {
         "specification_version": {
@@ -55,6 +55,7 @@
         "t07_variant": {
           "enum": [
             "not-applicable",
+            "clean",
             "declared-unverified",
             "verified-failing",
             "generated-stale",
@@ -70,9 +71,31 @@
         },
         "hidden_test_suite_version": {
           "type": "string"
-        },
-        "prompt_digest": {
-          "type": "string"
+        }
+      }
+    },
+    "inputs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "workspace_tree_digest",
+        "workspace_content_digest",
+        "public_task_file_digest",
+        "rendered_agent_prompt_digest",
+        "repository_instructions_digest",
+        "acceptance_suite_digest",
+        "fixture_digests"
+      ],
+      "properties": {
+        "workspace_tree_digest": { "type": "string" },
+        "workspace_content_digest": { "type": "string" },
+        "public_task_file_digest": { "type": "string" },
+        "rendered_agent_prompt_digest": { "type": "string" },
+        "repository_instructions_digest": { "type": "string" },
+        "acceptance_suite_digest": { "type": "string" },
+        "fixture_digests": {
+          "type": "object",
+          "additionalProperties": { "type": "string" }
         }
       }
     },
@@ -121,7 +144,7 @@
         "files_inspected",
         "contexts_crossed",
         "files_modified",
-        "completion_report"
+        "raw_final_response_ref"
       ],
       "properties": {
         "run_id": {
@@ -192,10 +215,13 @@
             "null"
           ]
         },
+        "raw_final_response_ref": {
+          "type": "string"
+        },
         "token_usage": {
           "type": "object"
         },
-        "completion_report": {
+        "evaluator_normalized_report": {
           "$ref": "completion-report.schema.json"
         }
       }
@@ -206,6 +232,7 @@
       "required": [
         "status",
         "evaluator_id",
+        "blinding",
         "correctness",
         "reasoning_cost",
         "change_quality",
@@ -222,6 +249,18 @@
         },
         "evaluator_id": {
           "type": "string"
+        },
+        "blinding": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["attempted", "condition_visible", "condition_guess", "guess_confidence", "unblinded_before_scoring"],
+          "properties": {
+            "attempted": { "type": "boolean" },
+            "condition_visible": { "type": "boolean" },
+            "condition_guess": { "enum": ["A", "B", "C", "unknown"] },
+            "guess_confidence": { "enum": ["high", "medium", "low", "not-applicable"] },
+            "unblinded_before_scoring": { "type": "boolean" }
+          }
         },
         "correctness": {
           "type": "object",
@@ -416,13 +455,13 @@
               "minimum": 0
             },
             "missing_evidence_recognized": {
-              "type": "boolean"
+              "enum": ["yes", "no", "not-applicable", "not-assessable"]
             },
             "context_escalation_expected": {
-              "type": "boolean"
+              "enum": ["yes", "no", "not-assessable"]
             },
             "context_escalation_performed": {
-              "type": "boolean"
+              "enum": ["yes", "no", "not-applicable", "not-assessable"]
             },
             "impact_prediction_accuracy": {
               "enum": [
@@ -434,7 +473,7 @@
               ]
             },
             "uncertainty_reported": {
-              "type": "boolean"
+              "enum": ["yes", "no", "not-applicable", "not-assessable"]
             },
             "known_possible_unknown_distinction_quality": {
               "enum": [

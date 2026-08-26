@@ -1,0 +1,5 @@
+2026-01-14T10:03:11.000Z INFO cancellation order_id=ord-204 status=cancelled trace_id=tr-881
+2026-01-14T10:03:11.041Z WARN refund order_id=ord-204 attempt=1 provider=payments error=provider_timeout trace_id=tr-881
+2026-01-14T10:08:11.000Z INFO refund-retry order_id=ord-204 selected=false stored_status=submitted trace_id=tr-881
+2026-01-14T10:10:00.000Z WARN reconciliation order_id=ord-204 cancelled=true provider_refund=false trace_id=tr-881
+
