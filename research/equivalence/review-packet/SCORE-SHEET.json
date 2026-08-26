@@ -1,0 +1,40 @@
+{
+  "review_version": "1.0",
+  "reviewer_id": "",
+  "independence_attestation": false,
+  "completed_at": "",
+  "workspaces": {
+    "workspace-1": {
+      "professionally_maintainable": "unscored",
+      "naming_and_structure": "unscored",
+      "test_quality": "unscored",
+      "instruction_quality": "unscored",
+      "artificial_advantage_or_obstacle": "unscored",
+      "notes": ""
+    },
+    "workspace-2": {
+      "professionally_maintainable": "unscored",
+      "naming_and_structure": "unscored",
+      "test_quality": "unscored",
+      "instruction_quality": "unscored",
+      "artificial_advantage_or_obstacle": "unscored",
+      "notes": ""
+    },
+    "workspace-3": {
+      "professionally_maintainable": "unscored",
+      "naming_and_structure": "unscored",
+      "test_quality": "unscored",
+      "instruction_quality": "unscored",
+      "artificial_advantage_or_obstacle": "unscored",
+      "notes": ""
+    }
+  },
+  "behavioral_equivalence": "unscored",
+  "task_mutation_equivalence": "unscored",
+  "t04_fact_equivalence": "unscored",
+  "t04_addressability_notes": "",
+  "material_concerns": [],
+  "pilot_approval": "unscored",
+  "signature": ""
+}
+

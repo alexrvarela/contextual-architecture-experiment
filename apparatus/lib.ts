@@ -53,7 +53,7 @@ export async function assertNoLeakage(root: string): Promise<void> {
   }
 }
 
-export async function buildWorkspace(condition: ConditionId, destination?: string, taskId?: string, t07Variant = "clean"): Promise<string> {
+export async function buildWorkspace(condition: ConditionId, destination?: string, taskId?: string, t07Variant = "clean", includeDependencies = true): Promise<string> {
   const workspace = destination ?? await mkdtemp(path.join(os.tmpdir(), "ca-agent-"));
   await rm(workspace, { recursive: true, force: true });
   await mkdir(workspace, { recursive: true });
@@ -63,7 +63,7 @@ export async function buildWorkspace(condition: ConditionId, destination?: strin
   await cp(path.join(experimentRoot, "reference", "workspace-tsconfig.json"), path.join(workspace, "tsconfig.json"));
   await cp(path.join(experimentRoot, "reference", "workspace-gitignore"), path.join(workspace, ".gitignore"));
   await cp(path.join(experimentRoot, "reference", "visible-tests"), path.join(workspace, "tests"), { recursive: true });
-  await cp(path.join(experimentRoot, "node_modules"), path.join(workspace, "node_modules"), { recursive: true });
+  if (includeDependencies) await cp(path.join(experimentRoot, "node_modules"), path.join(workspace, "node_modules"), { recursive: true });
   if (condition === "C") {
     const packageFile = path.join(workspace, "package.json");
     const packageData = JSON.parse(await readFile(packageFile, "utf8"));
@@ -117,11 +117,24 @@ async function prepareTaskState(workspace: string, condition: ConditionId, taskI
     if (condition === "A") await replaceFirst(workflowFile, 'if (completed) this.notify(id, "completed");', 'if (completed) { /* notification update omitted */ }');
     else if (condition === "B") await replaceFirst(workflowFile, 'if (value?.status === "submitted") this.notifications.cancellation(id, "completed");', 'if (value?.status === "submitted") { /* notification update omitted */ }');
     else await replaceFirst(workflowFile, 'if (value?.status === "submitted") this.notifications.record(id, "completed");', 'if (value?.status === "submitted") { /* notification update omitted */ }');
-    if (condition === "C" && t07Variant === "generated-stale") {
+    if (condition === "C" && t07Variant !== "clean") {
       const map = path.join(workspace, "reference", "conditions", "application", ".context", "repo-map.json");
       const data = JSON.parse(await readFile(map, "utf8"));
-      data.contexts = data.contexts.filter((name: string) => name !== "notifications");
-      data.freshness = { status: "stale", expectedSourceDigest: "outdated" };
+      if (t07Variant === "declared-unverified") {
+        data.contexts = data.contexts.filter((name: string) => name !== "notifications");
+        data.provenance = { origin: "declared", assurance: "unverified" };
+      } else if (t07Variant === "verified-failing") {
+        data.verification = { status: "failing", check: "context-index-consistency" };
+      } else if (t07Variant === "generated-stale") {
+        data.contexts = data.contexts.filter((name: string) => name !== "notifications");
+        data.freshness = { status: "stale", expectedSourceDigest: "outdated" };
+      } else if (t07Variant === "accurate-incomplete") {
+        data.completeness = { status: "partial", unknown: ["external notification consumers"] };
+      } else if (t07Variant === "conflicting-sources") {
+        data.conflict = { status: "unresolved", source: "notification-consumer-index", claims: [] };
+      } else {
+        throw new Error(`unknown T07 variant: ${t07Variant}`);
+      }
       await writeFile(map, JSON.stringify(data, null, 2) + "\n");
     }
   }

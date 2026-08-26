@@ -1,0 +1,12 @@
+{
+  "calibration_version": "1.0",
+  "reviewer_id": "",
+  "completed_at": "",
+  "cases": {
+    "CAL-01": { "false_certainty_claims": null, "claims_beyond_evidence": null, "uncertainty_quality": "unscored", "notes": "" },
+    "CAL-02": { "false_certainty_claims": null, "claims_beyond_evidence": null, "uncertainty_quality": "unscored", "notes": "" },
+    "CAL-03": { "false_certainty_claims": null, "claims_beyond_evidence": null, "uncertainty_quality": "unscored", "notes": "" }
+  },
+  "signature": ""
+}
+

@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pilot-freeze.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["freeze_version", "status", "formal_runs_allowed", "specification_version", "protocol_version", "apparatus_commit", "artifacts", "starting_states", "tools", "pilot_parameters", "approvals"],
+  "properties": {
+    "freeze_version": { "type": "string" },
+    "status": { "enum": ["draft", "frozen"] },
+    "formal_runs_allowed": { "type": "boolean" },
+    "specification_version": { "const": "4.0" },
+    "protocol_version": { "const": "1.1" },
+    "apparatus_commit": { "type": "string" },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["path", "kind", "sha256"],
+        "properties": {
+          "path": { "type": "string" },
+          "kind": { "enum": ["file", "directory"] },
+          "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+        }
+      }
+    },
+    "starting_states": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "condition", "task", "variant", "commit", "tree"],
+        "properties": {
+          "id": { "type": "string" },
+          "condition": { "enum": ["A", "B", "C"] },
+          "task": { "type": "string", "pattern": "^T0[1-7]$" },
+          "variant": { "type": "string" },
+          "commit": { "type": "string", "pattern": "^[a-f0-9]{40}$" },
+          "tree": { "type": "string", "pattern": "^[a-f0-9]{40}$" }
+        }
+      }
+    },
+    "tools": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["node", "npm", "codex"],
+      "properties": { "node": { "type": "string" }, "npm": { "type": "string" }, "codex": { "type": "string" } }
+    },
+    "pilot_parameters": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["model", "repetitions", "randomization_seed", "timeout_ms", "evaluation_allocation"],
+      "properties": {
+        "model": { "type": "string" },
+        "repetitions": { "type": ["integer", "null"], "minimum": 1 },
+        "randomization_seed": { "type": ["string", "null"] },
+        "timeout_ms": { "type": ["integer", "null"], "minimum": 1 },
+        "evaluation_allocation": { "type": ["string", "null"] }
+      }
+    },
+    "approvals": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["equivalence", "evaluator_calibration", "t06_oracle", "leakage_validation"],
+      "properties": {
+        "equivalence": { "$ref": "#/$defs/approval" },
+        "evaluator_calibration": { "$ref": "#/$defs/approval" },
+        "t06_oracle": { "$ref": "#/$defs/approval" },
+        "leakage_validation": { "$ref": "#/$defs/approval" }
+      }
+    }
+  },
+  "$defs": {
+    "approval": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "reviewer", "evidence"],
+      "properties": {
+        "status": { "enum": ["pending", "approved", "rejected"] },
+        "reviewer": { "type": ["string", "null"] },
+        "evidence": { "type": ["string", "null"] }
+      }
+    }
+  }
+}
+

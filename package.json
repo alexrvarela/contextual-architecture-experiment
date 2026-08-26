@@ -11,7 +11,9 @@
     "validate:run": "npm run build --silent && node dist/apparatus/validate-run.js",
     "workspace": "npm run build --silent && node dist/apparatus/build-workspace.js",
     "run:dry": "npm run build --silent && node dist/apparatus/run-agent.js",
-    "packet": "npm run build --silent && node dist/apparatus/create-evaluator-packet.js"
+    "packet": "npm run build --silent && node dist/apparatus/create-evaluator-packet.js",
+    "freeze:draft": "npm run build --silent && node dist/apparatus/generate-freeze.js",
+    "freeze:verify": "npm run build --silent && node dist/apparatus/verify-freeze.js"
   },
   "devDependencies": {
     "@types/node": "24.3.0",

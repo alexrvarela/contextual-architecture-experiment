@@ -42,6 +42,10 @@
         "repository_condition_identifier": {
           "type": "string"
         },
+        "freeze_manifest_digest": {
+          "type": ["string", "null"],
+          "pattern": "^[a-f0-9]{64}$"
+        },
         "application_commit": {
           "type": "string"
         },

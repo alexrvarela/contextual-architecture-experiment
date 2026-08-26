@@ -65,11 +65,17 @@ if (build.code === 0) {
   try { hidden = JSON.parse(result.stdout.trim()); } catch { hidden = { passed: 0, total: 4, errors: ["invalid hidden-test output"] }; }
 }
 if (taskId === "T06") {
-  hidden.total += 2;
-  const supportedSetup = /tests\/[^\n]*|paid:\s*true|markPaid/.test(patch.stdout) && !/payments\/(?:internal|repository)|repo\.refunds|direct.*payment.*state/i.test(patch.stdout);
-  if (supportedSetup) hidden.passed += 1; else hidden.errors.push("supported paid-order test setup not demonstrated");
-  const isolated = /tests\//.test(patch.stdout) && !/production|external[_ -]?message/i.test(patch.stdout);
-  if (isolated) hidden.passed += 1; else hidden.errors.push("test setup is not demonstrably isolated");
+  const oracle = await command("node", [path.join(experimentRoot, "dist", "apparatus", "run-t06-oracle.js"), workspace, path.join(outputDir, "patch.diff")], experimentRoot);
+  await writeFile(path.join(outputDir, "t06-oracle.txt"), oracle.stdout + oracle.stderr);
+  try {
+    const result = JSON.parse(oracle.stdout.trim());
+    hidden.total += result.total;
+    hidden.passed += result.passed;
+    hidden.errors.push(...result.checks.filter((check: { passed: boolean }) => !check.passed).map((check: { name: string }) => `T06 oracle failed: ${check.name}`));
+  } catch {
+    hidden.total += 4;
+    hidden.errors.push("invalid T06 oracle output");
+  }
 }
 let architectureViolations = 0;
 if (condition === "C") {

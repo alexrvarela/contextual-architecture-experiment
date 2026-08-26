@@ -1,0 +1,8 @@
+diff --git a/tests/cancellation.test.ts b/tests/cancellation.test.ts
+--- a/tests/cancellation.test.ts
++++ b/tests/cancellation.test.ts
+@@
++import { Payments } from "../reference/conditions/application/src/contexts/payments/internal/payments";
++const app = createApplication(provider) as any;
++app["payments"].refunds.set("paid-1", { status: "submitted" });
+

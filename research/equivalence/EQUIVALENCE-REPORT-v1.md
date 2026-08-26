@@ -5,7 +5,8 @@
 ## Established mechanically
 
 - A, B, and C implement the same `ReferenceApplication` operations.
-- All three pass the same 12 behavioral acceptance scenarios.
+- All three pass the same four behavioral scenarios, producing 12 passing test
+  instances across the three conditions.
 - Cancellation, fulfillment, refund retry, idempotency, and notification
   outcomes are equivalent.
 - All use the same TypeScript/Node runtime and deterministic provider simulator.

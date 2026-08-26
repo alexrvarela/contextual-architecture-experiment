@@ -1,0 +1,10 @@
+diff --git a/tests/cancellation.test.ts b/tests/cancellation.test.ts
+--- a/tests/cancellation.test.ts
++++ b/tests/cancellation.test.ts
+@@
++const provider = new ControlledRefundProvider();
++const app = createApplication(provider);
++await app.createOrder({ id: "paid-1", paid: true });
++await app.cancelOrder("paid-1");
++expect(await app.getRefund("paid-1")).toMatchObject({ status: "submitted" });
+
