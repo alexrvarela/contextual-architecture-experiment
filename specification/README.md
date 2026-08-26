@@ -1,6 +1,6 @@
-# Contextual Architecture v4
+# LLM-Optimized Software Architecture v4
 
-Contextual Architecture is a language-agnostic architecture for software
+LLM-Optimized Software Architecture is a language-agnostic architecture for software
 maintained by humans and probabilistic software agents.
 
 Its optimization objective is **Minimum Uncertain Reasoning**:

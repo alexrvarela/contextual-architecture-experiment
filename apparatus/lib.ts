@@ -11,8 +11,8 @@ export const experimentRoot = path.resolve(import.meta.dirname, "../..");
 export const sentinel = "PRIVATE_EXPERIMENT_SENTINEL_7f4dca51d93a4fd99a12";
 export const conditions = {
   A: "a-conventional",
-  B: "b-contextual-core",
-  C: "c-contextual-infrastructure",
+  B: "b-llm-optimized-core",
+  C: "c-llm-optimized-infrastructure",
 } as const;
 export type ConditionId = keyof typeof conditions;
 
@@ -49,7 +49,7 @@ export async function assertNoLeakage(root: string): Promise<void> {
     if (forbiddenNames.some((name) => relative.includes(name))) throw new Error(`private path leaked: ${relative}`);
     const content = await readFile(file);
     if (content.includes(Buffer.from(sentinel))) throw new Error(`private sentinel leaked: ${relative}`);
-    if (/\b(A|B|C)-(conventional|contextual)/i.test(content.toString("utf8"))) throw new Error(`treatment label leaked: ${relative}`);
+    if (/\b(A|B|C)-(conventional|llm-optimized)/i.test(content.toString("utf8"))) throw new Error(`treatment label leaked: ${relative}`);
   }
 }
 

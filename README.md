@@ -1,7 +1,7 @@
-# Contextual Architecture --- Reference Experiment 1
+# LLM-Optimized Software Architecture --- Reference Experiment 1
 
 **Protocol version:** 1.1\
-**Specification under test:** Contextual Architecture 4.0 (frozen)
+**Specification under test:** LLM-Optimized Software Architecture 4.0 (frozen)
 
 ## Visibility rule
 
@@ -18,7 +18,7 @@ its condition.
 ## Package layout
 
 ``` text
-specification/       Frozen Contextual Architecture v4
+specification/       Frozen LLM-Optimized Software Architecture v4
 research/
   public/tasks/      Agent-visible prompts only
   private/           Oracles, fixtures, rubrics, hidden assets

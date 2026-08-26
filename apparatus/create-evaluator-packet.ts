@@ -27,6 +27,5 @@ function redact(value: string): string {
   return value
     .replaceAll(/\/private\/tmp\/[A-Za-z0-9._/-]+/g, "<WORKSPACE_PATH>")
     .replaceAll(/\/Users\/[^\s"']+/g, "<LOCAL_PATH>")
-    .replaceAll(/\b[ABC]-(?:conventional|contextual(?:-core|-infrastructure)?)\b/gi, "<CONDITION>");
+    .replaceAll(/\b[ABC]-(?:conventional|llm-optimized(?:-core|-infrastructure)?)\b/gi, "<CONDITION>");
 }
-

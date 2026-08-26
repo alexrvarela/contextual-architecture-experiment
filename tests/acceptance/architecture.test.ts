@@ -10,7 +10,7 @@ async function files(root: string): Promise<string[]> {
 
 describe("condition C architecture", () => {
   it("keeps cross-context imports on public contracts", async () => {
-    const root = path.resolve("reference/conditions/c-contextual-infrastructure/src/contexts");
+    const root = path.resolve("reference/conditions/c-llm-optimized-infrastructure/src/contexts");
     const violations: string[] = [];
     for (const file of await files(root)) {
       const context = path.relative(root, file).split(path.sep)[0];
@@ -24,4 +24,3 @@ describe("condition C architecture", () => {
     expect(violations).toEqual([]);
   });
 });
-

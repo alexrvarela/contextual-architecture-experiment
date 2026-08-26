@@ -2,7 +2,7 @@
   "name": "orders",
   "purpose": { "value": "Owns order lifecycle and cancellation eligibility", "origin": "declared" },
   "publicContracts": { "value": ["OrdersCapability"], "origin": "derived" },
-  "invariants": [{ "rule": "fulfillment-started orders cannot be cancelled", "origin": "declared", "assurance": "verified", "verifiedBy": "contextual acceptance tests" }],
+  "invariants": [{ "rule": "fulfillment-started orders cannot be cancelled", "origin": "declared", "assurance": "verified", "verifiedBy": "LLM-optimized acceptance tests" }],
   "effects": { "value": { "writes": ["Order"] }, "origin": "derived", "assurance": "capability-bounded" },
   "proof": { "command": "npm test", "establishes": ["order cancellation transitions"], "doesNotEstablish": ["production provider behavior"] }
 }

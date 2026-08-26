@@ -1,4 +1,4 @@
-# Contextual Architecture --- Adoption and Tooling Guide
+# LLM-Optimized Software Architecture --- Adoption and Tooling Guide
 
 **Version:** 4.0\
 **Companion to:** `SPEC.md`

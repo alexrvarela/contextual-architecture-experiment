@@ -1,10 +1,10 @@
-# Contextual Architecture --- Agent Operating Protocol
+# LLM-Optimized Software Architecture --- Agent Operating Protocol
 
 **Version:** 4.0\
 **Companion to:** `SPEC.md`
 
 This is the default maintenance procedure for an LLM-based coding agent
-working in a repository that follows Contextual Architecture.
+working in a repository that follows LLM-Optimized Software Architecture.
 
 ------------------------------------------------------------------------
 

@@ -2,7 +2,7 @@
 
 Primary question:
 
-> Does Contextual Architecture measurably improve coding-agent
+> Does LLM-Optimized Software Architecture measurably improve coding-agent
 > maintenance compared with a credible conventional architecture?
 
 Key comparisons: - A vs B: structural effect - B vs C:
