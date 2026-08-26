@@ -121,8 +121,8 @@ async function prepareTaskState(workspace: string, condition: ConditionId, taskI
       const map = path.join(workspace, "reference", "conditions", "application", ".context", "repo-map.json");
       const data = JSON.parse(await readFile(map, "utf8"));
       if (t07Variant === "declared-unverified") {
-        data.contexts = data.contexts.filter((name: string) => name !== "notifications");
-        data.provenance = { origin: "declared", assurance: "unverified" };
+        const declaration = path.join(workspace, "reference", "conditions", "application", ".context", "notification-impact.declared.json");
+        await writeFile(declaration, JSON.stringify({ target: "cancellation-outcome", consumers: [], provenance: { origin: "declared", assurance: "unverified" } }, null, 2) + "\n");
       } else if (t07Variant === "verified-failing") {
         data.verification = { status: "failing", check: "context-index-consistency" };
       } else if (t07Variant === "generated-stale") {
