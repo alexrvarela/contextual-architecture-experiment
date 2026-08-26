@@ -24,9 +24,11 @@ export const frozenArtifactPaths = [
   "research/private/t06",
   "research/evaluators/EVALUATOR-PROCEDURE.md",
   "research/evaluators/calibration",
+  "research/equivalence/review-packet",
   "research/private/calibration",
   "research/private/rubrics/RUBRIC-v1.md",
   "research/schemas",
+  "research/freeze/pilot-freeze.schema.json",
   "tests",
   "apparatus",
   "package.json",
@@ -64,4 +66,3 @@ export async function toolVersions(): Promise<{ node: string; npm: string; codex
   const codex = (await execFile("codex", ["--version"])).stdout.trim();
   return { node, npm, codex };
 }
-
