@@ -33,3 +33,22 @@ research/
 ```
 
 Do not change v4 during the study. Record proposed changes separately.
+
+## Current status
+
+- Architecture v4: frozen.
+- Apparatus dry runs: complete; not treatment evidence.
+- Draft preregistration: present, not frozen.
+- T06 behavioral/structural oracle: mechanically calibrated.
+- Independent equivalence review: pending.
+- Independent evaluator calibration: pending.
+- Formal pilot: prohibited.
+
+Useful commands:
+
+``` text
+npm run check
+npm run workspace -- A|B|C <destination> <task> [variant]
+npm run freeze:draft
+npm run freeze:verify -- research/freeze/pilot-freeze.draft.json
+```

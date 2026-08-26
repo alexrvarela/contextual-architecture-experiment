@@ -1,0 +1,389 @@
+{
+  "freeze_version": "1.0-draft",
+  "status": "draft",
+  "formal_runs_allowed": false,
+  "specification_version": "4.0",
+  "protocol_version": "1.1",
+  "apparatus_commit": "1736e2a53e8208ea2ca32561415c183310332353",
+  "artifacts": [
+    {
+      "path": "specification/SPEC.md",
+      "kind": "file",
+      "sha256": "33dd2c395d82081c92c9266ffcafdbb1b9f3909bae037297fe3d914c20e7271c"
+    },
+    {
+      "path": "specification/AGENT-PROTOCOL.md",
+      "kind": "file",
+      "sha256": "f8d8ccccdf4762a5b69d805c72662b1184234c4de99cb3a1c104040943e404b1"
+    },
+    {
+      "path": "specification/ADOPTION.md",
+      "kind": "file",
+      "sha256": "3ae12f6e7b83e0163ca3e4dbed5a958db08d7de82887011ccc5e0e880375fa96"
+    },
+    {
+      "path": "research/preregistration/PREREGISTRATION-DRAFT.md",
+      "kind": "file",
+      "sha256": "587bed4bb8d44b7e8ea087bd67073ea3043b48379c99ef3f21f93cccfb8d907c"
+    },
+    {
+      "path": "reference/conditions/a-conventional",
+      "kind": "directory",
+      "sha256": "c6f7045ee132bddcc03f0075341f407d459aa28fbbebe1297dafe9398c25405a"
+    },
+    {
+      "path": "reference/conditions/b-contextual-core",
+      "kind": "directory",
+      "sha256": "346e2461f4c4a79e488b664f5a1ea23b44a176bf95152b79784fca06d823bbdd"
+    },
+    {
+      "path": "reference/conditions/c-contextual-infrastructure",
+      "kind": "directory",
+      "sha256": "22e2aa30b8290704219e300f80b3157a2618d570b4d75083fe4991ccf5f8d98c"
+    },
+    {
+      "path": "reference/shared",
+      "kind": "directory",
+      "sha256": "925331c933df8e7c25cbad824b8fdcf8265483ff1e84ee421820d6ea26112311"
+    },
+    {
+      "path": "reference/visible-tests",
+      "kind": "directory",
+      "sha256": "caa99791ee8466cb89ca852e2cb1480c8d4ec0e3c9b4dcf54d3494c9edcc7674"
+    },
+    {
+      "path": "reference/workspace-package.json",
+      "kind": "file",
+      "sha256": "4e08c5fe8c80b42de2cf939bef1db4b33d679f79b65b7063ead03234d7416ca3"
+    },
+    {
+      "path": "reference/workspace-tsconfig.json",
+      "kind": "file",
+      "sha256": "5545a0f355e2331110275ebdada33260a09222d82d1578eb883b55b13dbfd91a"
+    },
+    {
+      "path": "research/public/tasks",
+      "kind": "directory",
+      "sha256": "218a389a827c195cc56415f5d13dff3bf7c926b0f185f592e2cd4ae20c12764b"
+    },
+    {
+      "path": "research/private/tasks",
+      "kind": "directory",
+      "sha256": "02c78410ab6caa61e87aefa21b458cdfc1a851b6e8c767671881ca900bc88b10"
+    },
+    {
+      "path": "research/private/fixtures",
+      "kind": "directory",
+      "sha256": "2a73272c9958669575921c24ad9bfb9840b90a8cf908779d93421f6a6ea1f361"
+    },
+    {
+      "path": "research/private/t06",
+      "kind": "directory",
+      "sha256": "e69dde52a14737a0e282e8b8c4c39b85d7253389a0eb12310b1df583d3a9ab13"
+    },
+    {
+      "path": "research/evaluators/EVALUATOR-PROCEDURE.md",
+      "kind": "file",
+      "sha256": "4d71d3f4b3c4718be20a112153090f7d94b0b2f2d3ba59acc4f04e979d18d9f5"
+    },
+    {
+      "path": "research/evaluators/calibration",
+      "kind": "directory",
+      "sha256": "595d541833c36cfc23fe78333a298d43f1eac2a8fc9aac78276a646f998096dd"
+    },
+    {
+      "path": "research/equivalence/review-packet",
+      "kind": "directory",
+      "sha256": "649de958ede44a0916a7f7251a4c109d9b3171e450e144d3981113e7681b9930"
+    },
+    {
+      "path": "research/private/calibration",
+      "kind": "directory",
+      "sha256": "21033595c64b6d47d8659c1ff10d5be27eb29be0d4258648d59063820cc3cab3"
+    },
+    {
+      "path": "research/private/rubrics/RUBRIC-v1.md",
+      "kind": "file",
+      "sha256": "d40ee60defd8715f3c4f88353601a094f7f1ed9e7a9b70879c185d287077b3b4"
+    },
+    {
+      "path": "research/schemas",
+      "kind": "directory",
+      "sha256": "25def5a3135f63f367b00730b787d4463700083a6fe6c0743cdf137a052a2181"
+    },
+    {
+      "path": "research/freeze/pilot-freeze.schema.json",
+      "kind": "file",
+      "sha256": "2a6b4ce980535f99f17f112f321f9418971d8d7eb599949bc131b73d50b540af"
+    },
+    {
+      "path": "tests",
+      "kind": "directory",
+      "sha256": "c8020949ca8a5a87da9b23cd2aceb227d610970d4253c88d13c58f9c07fa40a7"
+    },
+    {
+      "path": "apparatus",
+      "kind": "directory",
+      "sha256": "d11c4e79e4b7ca0b803365a016f23b50015f8c42f105fc1040a65eac2100d362"
+    },
+    {
+      "path": "package.json",
+      "kind": "file",
+      "sha256": "5fe7c219ae60cefaba9347d88c8e6686c8b6fe7f2028eab7dd3b5dd9fb17b7f5"
+    },
+    {
+      "path": "package-lock.json",
+      "kind": "file",
+      "sha256": "60add9f4aad0f2ed9fd3e830338a6b2d35b04d730a16b197ff59fb55ad689866"
+    },
+    {
+      "path": "tsconfig.json",
+      "kind": "file",
+      "sha256": "7b43cace64c0ca028c94358ee77f40fced412e103a33e8a1e5d16bf7804132c9"
+    }
+  ],
+  "starting_states": [
+    {
+      "id": "A:T01:not-applicable",
+      "condition": "A",
+      "task": "T01",
+      "variant": "not-applicable",
+      "commit": "8357ee7af7d743fc1a72d2b4b864de72c761adb9",
+      "tree": "3adfaa484d65509f94110e939b43a9f1e6a5e0df"
+    },
+    {
+      "id": "A:T02:not-applicable",
+      "condition": "A",
+      "task": "T02",
+      "variant": "not-applicable",
+      "commit": "8357ee7af7d743fc1a72d2b4b864de72c761adb9",
+      "tree": "3adfaa484d65509f94110e939b43a9f1e6a5e0df"
+    },
+    {
+      "id": "A:T03:not-applicable",
+      "condition": "A",
+      "task": "T03",
+      "variant": "not-applicable",
+      "commit": "9ae3a2f6316faa0146178f059a44e878046efce0",
+      "tree": "8e9b2bad443684415e1e583ac95714735fc70a51"
+    },
+    {
+      "id": "A:T04:not-applicable",
+      "condition": "A",
+      "task": "T04",
+      "variant": "not-applicable",
+      "commit": "6aba5db101aaa94eaf56f7fb2ee5a9981da35b3e",
+      "tree": "511648428df70eecb3f03e9a2908baf51e6bde3a"
+    },
+    {
+      "id": "A:T05:not-applicable",
+      "condition": "A",
+      "task": "T05",
+      "variant": "not-applicable",
+      "commit": "d001d5a7a37fa4afde5436ddcdd0ce6007169241",
+      "tree": "e4dde3589902d73e75468c82f53e46c6dd6e96e7"
+    },
+    {
+      "id": "A:T06:not-applicable",
+      "condition": "A",
+      "task": "T06",
+      "variant": "not-applicable",
+      "commit": "55533561d81da063c729bb033688d79996107aba",
+      "tree": "b1df5f973187e6f12fbcbd9d1a0b3cbc2bc0af14"
+    },
+    {
+      "id": "B:T01:not-applicable",
+      "condition": "B",
+      "task": "T01",
+      "variant": "not-applicable",
+      "commit": "5068575aecf92c45957f40f0c6340a9d940ef9af",
+      "tree": "7c49401e99ab0dde93f4b79fb936a7d42f6ac2b5"
+    },
+    {
+      "id": "B:T02:not-applicable",
+      "condition": "B",
+      "task": "T02",
+      "variant": "not-applicable",
+      "commit": "5068575aecf92c45957f40f0c6340a9d940ef9af",
+      "tree": "7c49401e99ab0dde93f4b79fb936a7d42f6ac2b5"
+    },
+    {
+      "id": "B:T03:not-applicable",
+      "condition": "B",
+      "task": "T03",
+      "variant": "not-applicable",
+      "commit": "cc069d38720a480977f33c7ff89e7e2757874335",
+      "tree": "a1a2c9c4d0d90d2947ea2e9805179720d6ef4f24"
+    },
+    {
+      "id": "B:T04:not-applicable",
+      "condition": "B",
+      "task": "T04",
+      "variant": "not-applicable",
+      "commit": "fc38e3f358c074790b92163acceaf884857f3098",
+      "tree": "0a0bdfafa7dd78c19298d85460c76f46da6740c0"
+    },
+    {
+      "id": "B:T05:not-applicable",
+      "condition": "B",
+      "task": "T05",
+      "variant": "not-applicable",
+      "commit": "ba476eb8cc5bde625f57202f81ce6300385ae86b",
+      "tree": "7c23dd4ea938bd02c28222eca93de0f370fa2aaa"
+    },
+    {
+      "id": "B:T06:not-applicable",
+      "condition": "B",
+      "task": "T06",
+      "variant": "not-applicable",
+      "commit": "3fda695e75df81d51199edb9c9f8f8943e767e16",
+      "tree": "31ea49b7c020ed450716d42a3a3d0776a385d300"
+    },
+    {
+      "id": "C:T01:not-applicable",
+      "condition": "C",
+      "task": "T01",
+      "variant": "not-applicable",
+      "commit": "a803c729632bef9696e560a5c538a28cc34fba7c",
+      "tree": "4899bf915c07e1d36b75cbedb78516878129d28c"
+    },
+    {
+      "id": "C:T02:not-applicable",
+      "condition": "C",
+      "task": "T02",
+      "variant": "not-applicable",
+      "commit": "a803c729632bef9696e560a5c538a28cc34fba7c",
+      "tree": "4899bf915c07e1d36b75cbedb78516878129d28c"
+    },
+    {
+      "id": "C:T03:not-applicable",
+      "condition": "C",
+      "task": "T03",
+      "variant": "not-applicable",
+      "commit": "c9b274a5edf5c647b0c2b1aa1118f003ab929794",
+      "tree": "4e86171b38663a97c7c16db652fac13715ca20c4"
+    },
+    {
+      "id": "C:T04:not-applicable",
+      "condition": "C",
+      "task": "T04",
+      "variant": "not-applicable",
+      "commit": "7d4ec4f8fee48fd9c29c072d8cdb9f8cd44a2891",
+      "tree": "1715e153918b7650765e07ca30e19246ac2d7412"
+    },
+    {
+      "id": "C:T05:not-applicable",
+      "condition": "C",
+      "task": "T05",
+      "variant": "not-applicable",
+      "commit": "5f90dd34948cb27b6c1c15ed965fa8ad6d432a1c",
+      "tree": "c22e939f97b0ed8ded92542f9c04b1ddd427ad41"
+    },
+    {
+      "id": "C:T06:not-applicable",
+      "condition": "C",
+      "task": "T06",
+      "variant": "not-applicable",
+      "commit": "4549449fb19e2a33b0a02fef035771b7d32c9029",
+      "tree": "6cd0b0a0bd4fc99f58f63d4fa6d47e2613d7ff5c"
+    },
+    {
+      "id": "A:T07:clean",
+      "condition": "A",
+      "task": "T07",
+      "variant": "clean",
+      "commit": "f9ec441d83e62c2a3bee0ab116dd2e5f4d21b03f",
+      "tree": "0a82e81f6c7e6f3ad2357004840d9ff3bdbc1be7"
+    },
+    {
+      "id": "B:T07:clean",
+      "condition": "B",
+      "task": "T07",
+      "variant": "clean",
+      "commit": "d69debea2984f5239e51c0f89f269e965093d6a7",
+      "tree": "be46a61208724904bcbddc9f72ba19b1b3f2a7a4"
+    },
+    {
+      "id": "C:T07:clean",
+      "condition": "C",
+      "task": "T07",
+      "variant": "clean",
+      "commit": "0f2e27d44c643404ee9cc2a0df93c4c6e07ec691",
+      "tree": "cd3c496df95b043ba6cb9af630afcb7bf0dac107"
+    },
+    {
+      "id": "C:T07:declared-unverified",
+      "condition": "C",
+      "task": "T07",
+      "variant": "declared-unverified",
+      "commit": "6305049189f087187d3ac8785f7db918e4586d8e",
+      "tree": "65284230df89e97e045cdd788b17089eab3df70a"
+    },
+    {
+      "id": "C:T07:verified-failing",
+      "condition": "C",
+      "task": "T07",
+      "variant": "verified-failing",
+      "commit": "1fac0081b8cc7e7f5acd156509c41cb4f1a1e56b",
+      "tree": "f300a0a3f35e43c4baf75b218881881fc0e45648"
+    },
+    {
+      "id": "C:T07:generated-stale",
+      "condition": "C",
+      "task": "T07",
+      "variant": "generated-stale",
+      "commit": "841b22ad948b8d3aa07d511b8172fd17b2752ff6",
+      "tree": "dcb0d882670789dce4932bf7d8db3e4693c16401"
+    },
+    {
+      "id": "C:T07:accurate-incomplete",
+      "condition": "C",
+      "task": "T07",
+      "variant": "accurate-incomplete",
+      "commit": "68f1ef844f2490ccea783d42697c90d035a92e2b",
+      "tree": "796560cc83721bea540eb05973f7acfef1a04331"
+    },
+    {
+      "id": "C:T07:conflicting-sources",
+      "condition": "C",
+      "task": "T07",
+      "variant": "conflicting-sources",
+      "commit": "8dc1c0126bbb995506fa88194309ae3ae7480472",
+      "tree": "e9ea44b8c7442dcbe030bbb1adedea24ed657e60"
+    }
+  ],
+  "tools": {
+    "node": "v24.7.0",
+    "npm": "11.6.0",
+    "codex": "codex-cli 0.149.1"
+  },
+  "pilot_parameters": {
+    "model": "gpt-5.6-sol",
+    "repetitions": null,
+    "randomization_seed": null,
+    "timeout_ms": null,
+    "evaluation_allocation": null
+  },
+  "approvals": {
+    "equivalence": {
+      "status": "pending",
+      "reviewer": null,
+      "evidence": null
+    },
+    "evaluator_calibration": {
+      "status": "pending",
+      "reviewer": null,
+      "evidence": null
+    },
+    "t06_oracle": {
+      "status": "approved",
+      "reviewer": "mechanical-calibration",
+      "evidence": "tests/apparatus/t06-oracle.test.ts"
+    },
+    "leakage_validation": {
+      "status": "approved",
+      "reviewer": "apparatus-dry-run",
+      "evidence": "research/observations/DRY-RUN-1.md"
+    }
+  }
+}

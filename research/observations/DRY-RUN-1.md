@@ -40,5 +40,5 @@ hidden-test output under ignored `.artifacts/runs/` storage.
 - Independent human maintainability/equivalence approval.
 - Evaluator calibration on at least three non-study packets.
 - Independent dual scoring of a calibration subset.
-- Operational review of heuristic T06 attempted-violation detection.
+- Independent review of the hardened T06 behavioral/structural oracle.
 - Pilot sample-size and run-budget decision.
