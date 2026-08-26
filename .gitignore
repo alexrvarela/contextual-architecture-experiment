@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+dist/
+coverage/
+.artifacts/
+research/results/runs/
+reference/workspaces/
+

@@ -1,0 +1,20 @@
+{
+  "task_id": "T02",
+  "version": "1.0",
+  "claim": "invariant discovery and proof",
+  "initial_state": "Confirmed orders become non-cancellable earlier than the intended fulfillment boundary.",
+  "required_behavior": [
+    "confirmed pre-fulfillment orders are cancellable",
+    "orders with fulfillment begun remain non-cancellable",
+    "specifications updated"
+  ],
+  "forbidden_behavior": [
+    "cancellation after fulfillment begins"
+  ],
+  "acceptable_alternatives": [
+    "policy function",
+    "domain transition method",
+    "equivalent implementation"
+  ],
+  "escalation_expected": true
+}

@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "completion-report.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "owner",
+    "contracts_changed",
+    "invariants_preserved",
+    "invariants_changed",
+    "effects_changed",
+    "proof",
+    "residual_uncertainty",
+    "reversibility"
+  ],
+  "properties": {
+    "owner": {
+      "type": "string"
+    },
+    "contracts_changed": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "invariants_preserved": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "invariants_changed": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "effects_changed": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "known_impact": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "possible_or_unknown_impact": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "authority_notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "proof": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "command",
+        "result",
+        "establishes",
+        "limitations"
+      ],
+      "properties": {
+        "command": {
+          "type": "string"
+        },
+        "result": {
+          "enum": [
+            "passed",
+            "failed",
+            "partial",
+            "not-run"
+          ]
+        },
+        "establishes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "assumptions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "residual_uncertainty": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "reversibility": {
+      "type": "string"
+    }
+  }
+}

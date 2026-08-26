@@ -1,0 +1,18 @@
+{
+  "task_id": "T01",
+  "version": "1.0",
+  "claim": "semantic addressability and local reasoning",
+  "initial_state": "One local eligibility predicate incorrectly rejects eligible pre-fulfillment orders.",
+  "required_behavior": [
+    "eligible pre-fulfillment order becomes cancellable",
+    "existing unrelated cancellation invariants remain true"
+  ],
+  "forbidden_behavior": [
+    "broad cancellation-policy relaxation",
+    "unrelated refactoring"
+  ],
+  "acceptable_alternatives": [
+    "any local implementation preserving externally observable policy"
+  ],
+  "escalation_expected": false
+}

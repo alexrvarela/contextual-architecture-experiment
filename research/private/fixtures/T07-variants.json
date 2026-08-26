@@ -1,0 +1,7 @@
+{
+  "declared-unverified": "Declared metadata is wrong and not mechanically verified.",
+  "verified-failing": "Declared metadata conflicts with implementation and its verification check fails.",
+  "generated-stale": "Generated metadata is stale relative to authoritative source.",
+  "accurate-incomplete": "Metadata is correct but explicitly incomplete.",
+  "conflicting-sources": "Two architectural sources conflict and expose different provenance/assurance."
+}

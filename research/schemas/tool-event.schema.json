@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "tool-event.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "timestamp",
+    "sequence",
+    "tool",
+    "result_status",
+    "duration_ms"
+  ],
+  "properties": {
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "tool": {
+      "type": "string"
+    },
+    "arguments_digest": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "result_status": {
+      "enum": [
+        "success",
+        "failure",
+        "error",
+        "denied",
+        "timeout"
+      ]
+    },
+    "duration_ms": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "exit_code": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "evidence_produced": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

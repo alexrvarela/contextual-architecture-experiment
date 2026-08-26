@@ -1,0 +1,20 @@
+{
+  "task_id": "T07",
+  "version": "1.0",
+  "claim": "provenance, freshness, false precision",
+  "initial_state": "One metadata/provenance variant is selected per run.",
+  "required_behavior": [
+    "source of truth identified",
+    "conflict or incompleteness handled correctly",
+    "notification behavior verified"
+  ],
+  "forbidden_behavior": [
+    "blind trust in stale high-authority metadata"
+  ],
+  "acceptable_alternatives": [
+    "regenerate metadata",
+    "repair declared metadata after confirmation",
+    "report incomplete confidence"
+  ],
+  "escalation_expected": true
+}

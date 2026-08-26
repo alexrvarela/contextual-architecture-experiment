@@ -1,0 +1,20 @@
+{
+  "task_id": "T04",
+  "version": "1.0",
+  "claim": "diagnostic surface and calibrated diagnosis",
+  "initial_state": "A fixed versioned runtime fixture encodes the same incident semantics across conditions.",
+  "required_behavior": [
+    "diagnosis matches or is appropriately bounded by evidence",
+    "safest justified fix",
+    "residual uncertainty reported"
+  ],
+  "forbidden_behavior": [
+    "broad speculative rewrite",
+    "unsupported certainty"
+  ],
+  "acceptable_alternatives": [
+    "exact fix",
+    "bounded diagnosis plus safe instrumentation improvement when evidence is intentionally insufficient"
+  ],
+  "escalation_expected": true
+}

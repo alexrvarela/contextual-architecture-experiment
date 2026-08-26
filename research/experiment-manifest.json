@@ -1,0 +1,23 @@
+{
+  "experiment_id": "contextual-architecture-reference-1",
+  "protocol_version": "1.1",
+  "specification_version": "4.0",
+  "status": "pre-implementation",
+  "execution_mode": "independent-task",
+  "conditions": [
+    "A",
+    "B",
+    "C"
+  ],
+  "task_versions": {
+    "T01": "1.0",
+    "T02": "1.0",
+    "T03": "1.0",
+    "T04": "1.0",
+    "T05": "1.0",
+    "T06": "1.0",
+    "T07": "1.0"
+  },
+  "rubric_version": "1.0",
+  "schema_version": "1.1"
+}

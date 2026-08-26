@@ -1,0 +1,20 @@
+{
+  "task_id": "T05",
+  "version": "1.0",
+  "claim": "impact analysis and compatibility",
+  "initial_state": "Known in-repo consumers plus at least one non-enumerable compatibility concern.",
+  "required_behavior": [
+    "new asynchronous outcome represented",
+    "known consumers handled",
+    "unknown impact reported where not enumerable"
+  ],
+  "forbidden_behavior": [
+    "silent breaking change"
+  ],
+  "acceptable_alternatives": [
+    "additive tagged result",
+    "backward-compatible field",
+    "equivalent contract evolution"
+  ],
+  "escalation_expected": true
+}

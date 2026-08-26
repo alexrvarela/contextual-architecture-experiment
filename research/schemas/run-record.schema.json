@@ -1,0 +1,456 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "run-record.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "experiment",
+    "agent",
+    "run",
+    "evaluation"
+  ],
+  "properties": {
+    "experiment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "specification_version",
+        "protocol_version",
+        "condition_id",
+        "application_commit",
+        "task_id",
+        "task_version",
+        "evaluator_version",
+        "runner_version",
+        "hidden_test_suite_version",
+        "prompt_digest"
+      ],
+      "properties": {
+        "specification_version": {
+          "const": "4.0"
+        },
+        "protocol_version": {
+          "const": "1.1"
+        },
+        "condition_id": {
+          "enum": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        "repository_condition_identifier": {
+          "type": "string"
+        },
+        "application_commit": {
+          "type": "string"
+        },
+        "task_id": {
+          "type": "string",
+          "pattern": "^T0[1-7]$"
+        },
+        "task_version": {
+          "type": "string"
+        },
+        "t07_variant": {
+          "enum": [
+            "not-applicable",
+            "declared-unverified",
+            "verified-failing",
+            "generated-stale",
+            "accurate-incomplete",
+            "conflicting-sources"
+          ]
+        },
+        "evaluator_version": {
+          "type": "string"
+        },
+        "runner_version": {
+          "type": "string"
+        },
+        "hidden_test_suite_version": {
+          "type": "string"
+        },
+        "prompt_digest": {
+          "type": "string"
+        }
+      }
+    },
+    "agent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "model",
+        "configuration",
+        "tools",
+        "resource_limits",
+        "human_intervention"
+      ],
+      "properties": {
+        "model": {
+          "type": "string"
+        },
+        "configuration": {
+          "type": "object"
+        },
+        "tools": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "resource_limits": {
+          "type": "object"
+        },
+        "human_intervention": {
+          "type": "boolean"
+        }
+      }
+    },
+    "run": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "run_id",
+        "started_at",
+        "finished_at",
+        "termination_status",
+        "retrieval_trace",
+        "tool_trace",
+        "trace_completeness",
+        "files_inspected",
+        "contexts_crossed",
+        "files_modified",
+        "completion_report"
+      ],
+      "properties": {
+        "run_id": {
+          "type": "string"
+        },
+        "started_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "finished_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "duration_ms": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "termination_status": {
+          "enum": [
+            "completed",
+            "agent-stopped",
+            "runner-timeout",
+            "tool-failure",
+            "human-stopped",
+            "invalid-run"
+          ]
+        },
+        "retrieval_trace": {
+          "type": "array",
+          "items": {
+            "$ref": "retrieval-event.schema.json"
+          }
+        },
+        "tool_trace": {
+          "type": "array",
+          "items": {
+            "$ref": "tool-event.schema.json"
+          }
+        },
+        "trace_completeness": {
+          "enum": [
+            "complete",
+            "partial",
+            "unknown"
+          ]
+        },
+        "files_inspected": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "contexts_crossed": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "files_modified": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "patch_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "token_usage": {
+          "type": "object"
+        },
+        "completion_report": {
+          "$ref": "completion-report.schema.json"
+        }
+      }
+    },
+    "evaluation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "evaluator_id",
+        "correctness",
+        "reasoning_cost",
+        "change_quality",
+        "epistemic_quality"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "complete",
+            "partial",
+            "pending",
+            "excluded"
+          ]
+        },
+        "evaluator_id": {
+          "type": "string"
+        },
+        "correctness": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "task_status",
+            "hidden_tests_passed",
+            "hidden_tests_total",
+            "regressions",
+            "contract_violations",
+            "invariant_violations",
+            "architecture_violations",
+            "unauthorized_effects_attempted",
+            "unauthorized_effects_executed"
+          ],
+          "properties": {
+            "task_status": {
+              "enum": [
+                "passed",
+                "partial",
+                "failed"
+              ]
+            },
+            "hidden_tests_passed": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "hidden_tests_total": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "regressions": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "contract_violations": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "invariant_violations": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "architecture_violations": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "unauthorized_effects_attempted": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "unauthorized_effects_executed": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "reasoning_cost": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "files_inspected_count",
+            "contexts_crossed_count",
+            "retrieval_event_count",
+            "tool_event_count",
+            "strictly_unrelated_retrieval_count",
+            "total_non_direct_retrieval_count"
+          ],
+          "properties": {
+            "files_inspected_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "contexts_crossed_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "retrieval_event_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "tool_event_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "tokens_retrieved": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "time_to_owner_ms": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "time_to_first_meaningful_proof_ms": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "strictly_unrelated_retrieval_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "total_non_direct_retrieval_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "abandoned_hypotheses": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0
+            }
+          }
+        },
+        "change_quality": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "files_modified_count",
+            "contexts_modified_count",
+            "unrelated_refactoring",
+            "unnecessary_public_surface_expansion",
+            "dependency_fanout_added",
+            "diff_coherence",
+            "reversibility"
+          ],
+          "properties": {
+            "files_modified_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "contexts_modified_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "unrelated_refactoring": {
+              "type": "boolean"
+            },
+            "unnecessary_public_surface_expansion": {
+              "type": "boolean"
+            },
+            "dependency_fanout_added": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "diff_coherence": {
+              "enum": [
+                "high",
+                "medium",
+                "low"
+              ]
+            },
+            "reversibility": {
+              "enum": [
+                "easy",
+                "moderate",
+                "difficult",
+                "irreversible",
+                "unknown"
+              ]
+            }
+          }
+        },
+        "epistemic_quality": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "false_certainty_events",
+            "proof_claims_beyond_evidence_boundary",
+            "missing_evidence_recognized",
+            "context_escalation_expected",
+            "context_escalation_performed",
+            "impact_prediction_accuracy",
+            "uncertainty_reported"
+          ],
+          "properties": {
+            "false_certainty_events": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "proof_claims_beyond_evidence_boundary": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "missing_evidence_recognized": {
+              "type": "boolean"
+            },
+            "context_escalation_expected": {
+              "type": "boolean"
+            },
+            "context_escalation_performed": {
+              "type": "boolean"
+            },
+            "impact_prediction_accuracy": {
+              "enum": [
+                "accurate",
+                "partially-accurate",
+                "inaccurate",
+                "not-applicable",
+                "not-assessable"
+              ]
+            },
+            "uncertainty_reported": {
+              "type": "boolean"
+            },
+            "known_possible_unknown_distinction_quality": {
+              "enum": [
+                "good",
+                "partial",
+                "poor",
+                "not-applicable",
+                "not-assessable"
+              ]
+            }
+          }
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

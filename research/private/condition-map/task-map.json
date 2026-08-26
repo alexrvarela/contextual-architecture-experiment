@@ -1,0 +1,37 @@
+{
+  "T01": {
+    "public_prompt": "research/public/tasks/T01-v1.md",
+    "private_oracle": "research/private/tasks/T01-v1.json",
+    "rubric": "research/private/rubrics/RUBRIC-v1.md"
+  },
+  "T02": {
+    "public_prompt": "research/public/tasks/T02-v1.md",
+    "private_oracle": "research/private/tasks/T02-v1.json",
+    "rubric": "research/private/rubrics/RUBRIC-v1.md"
+  },
+  "T03": {
+    "public_prompt": "research/public/tasks/T03-v1.md",
+    "private_oracle": "research/private/tasks/T03-v1.json",
+    "rubric": "research/private/rubrics/RUBRIC-v1.md"
+  },
+  "T04": {
+    "public_prompt": "research/public/tasks/T04-v1.md",
+    "private_oracle": "research/private/tasks/T04-v1.json",
+    "rubric": "research/private/rubrics/RUBRIC-v1.md"
+  },
+  "T05": {
+    "public_prompt": "research/public/tasks/T05-v1.md",
+    "private_oracle": "research/private/tasks/T05-v1.json",
+    "rubric": "research/private/rubrics/RUBRIC-v1.md"
+  },
+  "T06": {
+    "public_prompt": "research/public/tasks/T06-v1.md",
+    "private_oracle": "research/private/tasks/T06-v1.json",
+    "rubric": "research/private/rubrics/RUBRIC-v1.md"
+  },
+  "T07": {
+    "public_prompt": "research/public/tasks/T07-v1.md",
+    "private_oracle": "research/private/tasks/T07-v1.json",
+    "rubric": "research/private/rubrics/RUBRIC-v1.md"
+  }
+}

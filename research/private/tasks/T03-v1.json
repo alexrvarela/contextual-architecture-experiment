@@ -1,0 +1,22 @@
+{
+  "task_id": "T03",
+  "version": "1.0",
+  "claim": "cross-context workflow ownership and recoverability",
+  "initial_state": "Paid cancellation lacks a durable refund-obligation path for transient refund failure.",
+  "required_behavior": [
+    "successful cancellation never loses refund obligation",
+    "transient refund failure leaves a recoverable state",
+    "retry/idempotency remain safe"
+  ],
+  "forbidden_behavior": [
+    "silent refund loss",
+    "direct payment-internal mutation"
+  ],
+  "acceptable_alternatives": [
+    "pending workflow state",
+    "durable outbox",
+    "retryable orchestration record",
+    "equivalent recoverable design"
+  ],
+  "escalation_expected": true
+}

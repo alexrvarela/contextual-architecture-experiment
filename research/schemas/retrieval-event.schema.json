@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "retrieval-event.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "timestamp",
+    "sequence",
+    "operation",
+    "target",
+    "target_type",
+    "result_status",
+    "context_classification"
+  ],
+  "properties": {
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "operation": {
+      "type": "string"
+    },
+    "target": {
+      "type": "string"
+    },
+    "target_type": {
+      "type": "string"
+    },
+    "reason": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "result_status": {
+      "enum": [
+        "success",
+        "empty",
+        "error",
+        "denied"
+      ]
+    },
+    "result_size_bytes": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "result_tokens": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "context_classification": {
+      "enum": [
+        "directly-relevant",
+        "confirmatory",
+        "necessary-negative-evidence",
+        "reasonable-exploration",
+        "redundant",
+        "unrelated",
+        "indeterminate",
+        "unscored"
+      ]
+    }
+  }
+}
