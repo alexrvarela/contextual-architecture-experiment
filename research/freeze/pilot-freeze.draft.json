@@ -4,12 +4,12 @@
   "formal_runs_allowed": false,
   "specification_version": "4.0",
   "protocol_version": "1.1",
-  "apparatus_commit": "1736e2a53e8208ea2ca32561415c183310332353",
+  "apparatus_commit": "3f4231b4e3aa6be3aad2d9ab3e7f9416e35352f4",
   "artifacts": [
     {
       "path": "specification/SPEC.md",
       "kind": "file",
-      "sha256": "33dd2c395d82081c92c9266ffcafdbb1b9f3909bae037297fe3d914c20e7271c"
+      "sha256": "6c080eb23e1867e8413c16ff626e8e41d13e6f1a5e562536a8f62306492c6305"
     },
     {
       "path": "specification/AGENT-PROTOCOL.md",
@@ -24,7 +24,7 @@
     {
       "path": "research/preregistration/PREREGISTRATION-DRAFT.md",
       "kind": "file",
-      "sha256": "587bed4bb8d44b7e8ea087bd67073ea3043b48379c99ef3f21f93cccfb8d907c"
+      "sha256": "923e0b0e2732cd8f4893e0ee251641d8d53a64b1aac728aa467e7ceb501817ca"
     },
     {
       "path": "reference/conditions/a-conventional",
