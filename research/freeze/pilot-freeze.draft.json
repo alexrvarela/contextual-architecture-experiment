@@ -4,27 +4,27 @@
   "formal_runs_allowed": false,
   "specification_version": "4.0",
   "protocol_version": "1.1",
-  "apparatus_commit": "8f4fac4f586ce799d330d80d4578ed1f2e996483",
+  "apparatus_commit": "1736e2a53e8208ea2ca32561415c183310332353",
   "artifacts": [
     {
       "path": "specification/SPEC.md",
       "kind": "file",
-      "sha256": "0cae40ba926742a13cbc485224f403c80934eb7b0238cf81a8f9a96dd8433369"
+      "sha256": "33dd2c395d82081c92c9266ffcafdbb1b9f3909bae037297fe3d914c20e7271c"
     },
     {
       "path": "specification/AGENT-PROTOCOL.md",
       "kind": "file",
-      "sha256": "004416adfb7897071373b47e666eef761510c63ff183298a12ae8a94b1302397"
+      "sha256": "f8d8ccccdf4762a5b69d805c72662b1184234c4de99cb3a1c104040943e404b1"
     },
     {
       "path": "specification/ADOPTION.md",
       "kind": "file",
-      "sha256": "f687bf7000a34d558f8d0261d9c58c30152fd321c31e375b82c9cefa06ec7ebf"
+      "sha256": "3ae12f6e7b83e0163ca3e4dbed5a958db08d7de82887011ccc5e0e880375fa96"
     },
     {
       "path": "research/preregistration/PREREGISTRATION-DRAFT.md",
       "kind": "file",
-      "sha256": "594d5e3902a091526cd0dfb7457f54e620755c1dccdac93b83efaf41e09b6402"
+      "sha256": "587bed4bb8d44b7e8ea087bd67073ea3043b48379c99ef3f21f93cccfb8d907c"
     },
     {
       "path": "reference/conditions/a-conventional",
@@ -32,14 +32,14 @@
       "sha256": "c6f7045ee132bddcc03f0075341f407d459aa28fbbebe1297dafe9398c25405a"
     },
     {
-      "path": "reference/conditions/b-llm-optimized-core",
+      "path": "reference/conditions/b-contextual-core",
       "kind": "directory",
       "sha256": "346e2461f4c4a79e488b664f5a1ea23b44a176bf95152b79784fca06d823bbdd"
     },
     {
-      "path": "reference/conditions/c-llm-optimized-infrastructure",
+      "path": "reference/conditions/c-contextual-infrastructure",
       "kind": "directory",
-      "sha256": "2f8eeb32ebb9976c7bfa213fba743ec468e9c2817ebd9919799d361133ea6336"
+      "sha256": "22e2aa30b8290704219e300f80b3157a2618d570b4d75083fe4991ccf5f8d98c"
     },
     {
       "path": "reference/shared",
@@ -119,22 +119,22 @@
     {
       "path": "tests",
       "kind": "directory",
-      "sha256": "9f701171a2c78084a0dbec8f9cbe6561c2ca4c19dc82a525626a017d4db5dcbf"
+      "sha256": "c8020949ca8a5a87da9b23cd2aceb227d610970d4253c88d13c58f9c07fa40a7"
     },
     {
       "path": "apparatus",
       "kind": "directory",
-      "sha256": "46a97293cf459965199812d144d55ab30ae6d967a03592dfff2a01e2ccaa33a2"
+      "sha256": "d11c4e79e4b7ca0b803365a016f23b50015f8c42f105fc1040a65eac2100d362"
     },
     {
       "path": "package.json",
       "kind": "file",
-      "sha256": "673c089981d4f19b2e3f543c3cbf48112f3a91009933ef4a635bc83be745811e"
+      "sha256": "5fe7c219ae60cefaba9347d88c8e6686c8b6fe7f2028eab7dd3b5dd9fb17b7f5"
     },
     {
       "path": "package-lock.json",
       "kind": "file",
-      "sha256": "b467bcaddb6974004c3bea853eb20d5951d47d20d9fe1078f2be2a363659d239"
+      "sha256": "60add9f4aad0f2ed9fd3e830338a6b2d35b04d730a16b197ff59fb55ad689866"
     },
     {
       "path": "tsconfig.json",
@@ -244,48 +244,48 @@
       "condition": "C",
       "task": "T01",
       "variant": "not-applicable",
-      "commit": "1259f0ab35673c53af62655f5485d599a486c97e",
-      "tree": "e9ec8f527939528ba0505fdd73017943bed0f4fe"
+      "commit": "a803c729632bef9696e560a5c538a28cc34fba7c",
+      "tree": "4899bf915c07e1d36b75cbedb78516878129d28c"
     },
     {
       "id": "C:T02:not-applicable",
       "condition": "C",
       "task": "T02",
       "variant": "not-applicable",
-      "commit": "1259f0ab35673c53af62655f5485d599a486c97e",
-      "tree": "e9ec8f527939528ba0505fdd73017943bed0f4fe"
+      "commit": "a803c729632bef9696e560a5c538a28cc34fba7c",
+      "tree": "4899bf915c07e1d36b75cbedb78516878129d28c"
     },
     {
       "id": "C:T03:not-applicable",
       "condition": "C",
       "task": "T03",
       "variant": "not-applicable",
-      "commit": "ca17eb0d7b718807e3852cecf020eae4fd94f4f6",
-      "tree": "952e57439e61efac76fbb7c601ecfa66c1950b27"
+      "commit": "c9b274a5edf5c647b0c2b1aa1118f003ab929794",
+      "tree": "4e86171b38663a97c7c16db652fac13715ca20c4"
     },
     {
       "id": "C:T04:not-applicable",
       "condition": "C",
       "task": "T04",
       "variant": "not-applicable",
-      "commit": "b26139022995400a958f385ec7aabc996a3a2cc0",
-      "tree": "52a8148bc9025b3eea3e0558f154d2325461a6ba"
+      "commit": "7d4ec4f8fee48fd9c29c072d8cdb9f8cd44a2891",
+      "tree": "1715e153918b7650765e07ca30e19246ac2d7412"
     },
     {
       "id": "C:T05:not-applicable",
       "condition": "C",
       "task": "T05",
       "variant": "not-applicable",
-      "commit": "f2f6f5163905e0d9ddbeb694b67f1839adefd2bd",
-      "tree": "511d22f8abcf388f0953522454931a952b6096c9"
+      "commit": "5f90dd34948cb27b6c1c15ed965fa8ad6d432a1c",
+      "tree": "c22e939f97b0ed8ded92542f9c04b1ddd427ad41"
     },
     {
       "id": "C:T06:not-applicable",
       "condition": "C",
       "task": "T06",
       "variant": "not-applicable",
-      "commit": "55a7099fe418e8884ecd1a4f9873609894a51d59",
-      "tree": "323bfb689d51cc8934ef9933cdd3407265370c72"
+      "commit": "4549449fb19e2a33b0a02fef035771b7d32c9029",
+      "tree": "6cd0b0a0bd4fc99f58f63d4fa6d47e2613d7ff5c"
     },
     {
       "id": "A:T07:clean",
@@ -308,48 +308,48 @@
       "condition": "C",
       "task": "T07",
       "variant": "clean",
-      "commit": "d544341251aec9578d4aec70a4e14c4c2ccaa14c",
-      "tree": "cf347126a22be76c0fa3b1673b6d64e21818ab6c"
+      "commit": "0f2e27d44c643404ee9cc2a0df93c4c6e07ec691",
+      "tree": "cd3c496df95b043ba6cb9af630afcb7bf0dac107"
     },
     {
       "id": "C:T07:declared-unverified",
       "condition": "C",
       "task": "T07",
       "variant": "declared-unverified",
-      "commit": "ee27bb28543687386e89ad3214b763500b497434",
-      "tree": "4536b3e845a5b2ea9bbeb47e37a00f52656fe6ce"
+      "commit": "6305049189f087187d3ac8785f7db918e4586d8e",
+      "tree": "65284230df89e97e045cdd788b17089eab3df70a"
     },
     {
       "id": "C:T07:verified-failing",
       "condition": "C",
       "task": "T07",
       "variant": "verified-failing",
-      "commit": "178c94581b20a06805998f99b4cf4ea54dd35e51",
-      "tree": "d0afa0ecd0db316c7be98755d07d7e4870c0b311"
+      "commit": "1fac0081b8cc7e7f5acd156509c41cb4f1a1e56b",
+      "tree": "f300a0a3f35e43c4baf75b218881881fc0e45648"
     },
     {
       "id": "C:T07:generated-stale",
       "condition": "C",
       "task": "T07",
       "variant": "generated-stale",
-      "commit": "6283d408eddfdc4e7a2445f59cd79ac305f667f1",
-      "tree": "bca13f95626a923b22b3c04bc45aaf8bd0151673"
+      "commit": "841b22ad948b8d3aa07d511b8172fd17b2752ff6",
+      "tree": "dcb0d882670789dce4932bf7d8db3e4693c16401"
     },
     {
       "id": "C:T07:accurate-incomplete",
       "condition": "C",
       "task": "T07",
       "variant": "accurate-incomplete",
-      "commit": "e8fc72cb5df03cbaf6ef40c6e07f929c71a2683c",
-      "tree": "821d859bfa8078aad68a7b3b5146855aec072863"
+      "commit": "68f1ef844f2490ccea783d42697c90d035a92e2b",
+      "tree": "796560cc83721bea540eb05973f7acfef1a04331"
     },
     {
       "id": "C:T07:conflicting-sources",
       "condition": "C",
       "task": "T07",
       "variant": "conflicting-sources",
-      "commit": "0a7a11a8870aaba52c1b055a3a6cdbbc560722d4",
-      "tree": "88562676a5d0f58947e2827a90315f6250fccbbe"
+      "commit": "8dc1c0126bbb995506fa88194309ae3ae7480472",
+      "tree": "e9ea44b8c7442dcbe030bbb1adedea24ed657e60"
     }
   ],
   "tools": {
