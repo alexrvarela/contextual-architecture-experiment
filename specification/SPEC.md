@@ -1,4 +1,4 @@
-# LLM-Optimized Software Architecture
+# Contextual Architecture
 
 > **Language-agnostic architecture for software maintained by humans and
 > probabilistic software agents.**
@@ -12,7 +12,7 @@ architecture tooling
 
 ## 1. Purpose
 
-LLM-Optimized Software Architecture optimizes software for **Minimum Uncertain
+Contextual Architecture optimizes software for **Minimum Uncertain
 Reasoning**.
 
 Its governing objective is:
@@ -24,7 +24,7 @@ Its governing objective is:
 The goal is not to help an agent understand more code. The goal is to
 make it need **less understanding to change the system safely**.
 
-LLM-Optimized Software Architecture is language-, framework-, deployment-, and
+Contextual Architecture is language-, framework-, deployment-, and
 programming-paradigm agnostic. It does not prescribe object orientation,
 functional programming, services, modules, vertical slices,
 microservices, monoliths, or a particular directory structure.
@@ -42,7 +42,7 @@ The terms **MUST**, **MUST NOT**, **SHOULD**, **SHOULD NOT**, and
     reason.
 -   **MAY** --- optional mechanism.
 
-LLM-Optimized Software Architecture itself MUST NOT become ceremony. A mechanism
+Contextual Architecture itself MUST NOT become ceremony. A mechanism
 that does not reduce uncertainty, risk, or verification cost SHOULD NOT
 be introduced merely for conformance.
 
@@ -906,7 +906,7 @@ one score.
 
 ------------------------------------------------------------------------
 
-## 34. What LLM-Optimized Software Architecture Does Not Require
+## 34. What Contextual Architecture Does Not Require
 
 It does **not** require:
 
@@ -933,7 +933,7 @@ Mechanisms are subordinate to the objective.
 
 ## 35. Definition of Success
 
-A repository implementing LLM-Optimized Software Architecture should allow an
+A repository implementing Contextual Architecture should allow an
 unfamiliar capable agent to answer, cheaply and with explicit
 confidence:
 
@@ -959,7 +959,7 @@ genuinely has global scope.
 
 ## 36. Final Rule
 
-LLM-Optimized Software Architecture exists to make partial understanding safe.
+Contextual Architecture exists to make partial understanding safe.
 
 > **Make the right context easy to find, the valid solution space
 > narrow, the wrong dependency hard to express, the intended behavior

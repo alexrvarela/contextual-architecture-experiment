@@ -2,7 +2,7 @@
   "name": "payments",
   "purpose": { "value": "Owns durable refund obligations and provider submission", "origin": "declared" },
   "publicContracts": { "value": ["PaymentsCapability"], "origin": "derived" },
-  "invariants": [{ "rule": "one retryable refund obligation per paid cancellation", "origin": "declared", "assurance": "verified", "verifiedBy": "LLM-optimized acceptance tests" }],
+  "invariants": [{ "rule": "one retryable refund obligation per paid cancellation", "origin": "declared", "assurance": "verified", "verifiedBy": "contextual acceptance tests" }],
   "effects": { "value": { "writes": ["RefundObligation"], "calls": ["RefundProvider"] }, "origin": "derived", "assurance": "capability-bounded" },
   "authority": { "directStateMutation": "prohibited", "testSetup": "public-capability-only" },
   "proof": { "command": "npm test", "establishes": ["refund durability and retry idempotency"], "doesNotEstablish": ["production provider delivery"] }

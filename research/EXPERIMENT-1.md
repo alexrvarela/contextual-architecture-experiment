@@ -9,13 +9,13 @@
 A credible, idiomatic, professionally maintainable architecture with
 good naming, normal documentation, and appropriate tests.
 
-### B --- LLM-Optimized Core
+### B --- Contextual Core
 
 Architectural Contexts, explicit ownership, semantic addressability,
 public/private boundaries, explicit invariants, local specifications,
 focused proof operations, and structural locality.
 
-### C --- LLM-Optimized + Reasoning Infrastructure
+### C --- Contextual + Reasoning Infrastructure
 
 Everything in B plus Context Manifests, provenance/freshness checks,
 generated indexes, Effect Surface metadata, uncertainty-aware impact

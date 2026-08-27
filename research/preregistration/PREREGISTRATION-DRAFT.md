@@ -6,7 +6,7 @@
 > are non-study apparatus-validation runs and must not be interpreted as
 > estimates of treatment effectiveness.
 
-**Specification:** LLM-Optimized Software Architecture 4.0  
+**Specification:** Contextual Architecture 4.0  
 **Protocol:** Experiment Protocol 1.1  
 **Apparatus:** 1.1.x pre-pilot  
 **Primary execution mode:** independent unfamiliar-agent runs
@@ -14,7 +14,7 @@
 ## Research question
 
 When unfamiliar coding agents maintain behaviorally equivalent software, how do
-conventional architecture, LLM-Optimized Core, and LLM-Optimized plus Reasoning
+conventional architecture, Contextual Core, and Contextual plus Reasoning
 Infrastructure differ in correctness, maintenance quality, calibration, and
 cost?
 
@@ -25,9 +25,9 @@ mixed results are interpreted as tradeoffs.
 ## Conditions
 
 - **A — Conventional:** credible idiomatic layered TypeScript application.
-- **B — LLM-Optimized Core:** explicit contexts, ownership, public contracts,
+- **B — Contextual Core:** explicit contexts, ownership, public contracts,
   invariants, workflow ownership, and focused proof operations.
-- **C — LLM-Optimized plus Reasoning Infrastructure:** B plus manifests,
+- **C — Contextual plus Reasoning Infrastructure:** B plus manifests,
   provenance/freshness, indexes, Effect Surfaces, impact queries, Evidence
   Boundaries, structured diagnostics, and authority enforcement.
 
@@ -180,3 +180,4 @@ low-quality reasoning are outcomes—not exclusion reasons.
   seed resolved.
 - Pilot freeze manifest generated and integrity/reconstruction verification
   passes.
+

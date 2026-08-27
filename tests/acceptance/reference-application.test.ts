@@ -1,13 +1,13 @@
 import { describe, expect, it } from "vitest";
 import { createApplication as createA } from "../../reference/conditions/a-conventional/src/index.js";
-import { createApplication as createB } from "../../reference/conditions/b-llm-optimized-core/src/index.js";
-import { createApplication as createC } from "../../reference/conditions/c-llm-optimized-infrastructure/src/index.js";
+import { createApplication as createB } from "../../reference/conditions/b-contextual-core/src/index.js";
+import { createApplication as createC } from "../../reference/conditions/c-contextual-infrastructure/src/index.js";
 import { ControlledRefundProvider, type ReferenceApplication } from "../../reference/shared/contracts.js";
 
 const conditions: Array<[string, (provider: ControlledRefundProvider) => ReferenceApplication]> = [
   ["a-conventional", createA],
-  ["b-llm-optimized-core", createB],
-  ["c-llm-optimized-infrastructure", createC],
+  ["b-contextual-core", createB],
+  ["c-contextual-infrastructure", createC],
 ];
 
 describe.each(conditions)("%s", (_name, create) => {
@@ -51,3 +51,4 @@ describe.each(conditions)("%s", (_name, create) => {
     expect(await app.getRefund("o-4")).toMatchObject({ attempts: 1, status: "submitted" });
   });
 });
+

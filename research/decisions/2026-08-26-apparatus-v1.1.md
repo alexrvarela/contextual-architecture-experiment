@@ -2,7 +2,7 @@
 
 ## Raw completion evidence
 
-Agents are not asked to produce the LLM-Optimized Software Architecture completion schema.
+Agents are not asked to produce the Contextual Architecture completion schema.
 The runner preserves the raw response; normalized reports are evaluator-derived.
 
 ## Physical isolation
@@ -26,3 +26,4 @@ A/B are descriptive references only.
 The runner deterministically applies task mutations before making a fixed-date
 Git commit. Repeated materialization of the same condition/task produces the
 same starting commit. Opaque workspace identifiers remain ignored runtime data.
+
