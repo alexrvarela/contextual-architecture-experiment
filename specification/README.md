@@ -1,7 +1,12 @@
 # Contextual Architecture v4
 
-Contextual Architecture is a language-agnostic architecture for software
-maintained by humans and probabilistic software agents.
+Contextual Architecture is an **LLM-Optimized Software Architecture** designed
+for change, correctness, and containment of failure.
+
+It is deliberately optimized around the capabilities, limitations, context
+economics, verification needs, and failure modes of LLM coding agents. Human
+maintainability remains an important constraint and benefit, but is not the
+defining optimization target.
 
 Its optimization objective is **Minimum Uncertain Reasoning**:
 

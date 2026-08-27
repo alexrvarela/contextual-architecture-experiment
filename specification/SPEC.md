@@ -1,12 +1,28 @@
 # Contextual Architecture
 
-> **Language-agnostic architecture for software maintained by humans and
-> probabilistic software agents.**
+> **An LLM-Optimized Software Architecture designed for change, correctness,
+> and containment of failure.**
 
 **Version:** 4.0\
 **Status:** Core specification\
 **Audience:** Humans, coding agents, reviewers, automation, and
 architecture tooling
+
+------------------------------------------------------------------------
+
+## Nomenclature
+
+-   **Category:** LLM-Optimized Software Architecture
+-   **Architecture:** Contextual Architecture
+-   **Primary objective:** Optimize for change, correctness, and containment
+    of failure
+-   **Primary maintainer model:** LLM coding agents, with humans supervising
+    and collaborating
+
+Contextual Architecture is deliberately optimized around the capabilities,
+limitations, context economics, verification needs, and failure modes of LLM
+coding agents. Human maintainability remains an important constraint and
+benefit, but is not the defining optimization target.
 
 ------------------------------------------------------------------------
 

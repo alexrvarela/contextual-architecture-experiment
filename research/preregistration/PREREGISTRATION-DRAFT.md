@@ -7,6 +7,7 @@
 > estimates of treatment effectiveness.
 
 **Specification:** Contextual Architecture 4.0  
+**Architecture category:** LLM-Optimized Software Architecture\
 **Protocol:** Experiment Protocol 1.1  
 **Apparatus:** 1.1.x pre-pilot  
 **Primary execution mode:** independent unfamiliar-agent runs
@@ -180,4 +181,3 @@ low-quality reasoning are outcomes—not exclusion reasons.
   seed resolved.
 - Pilot freeze manifest generated and integrity/reconstruction verification
   passes.
-

@@ -3,6 +3,12 @@
 **Protocol version:** 1.1\
 **Specification under test:** Contextual Architecture 4.0 (frozen)
 
+Contextual Architecture is an **LLM-Optimized Software Architecture**
+designed for change, correctness, and containment of failure. It is deliberately
+optimized around the capabilities, limitations, context economics, verification
+needs, and failure modes of LLM coding agents. Human maintainability remains an
+important constraint and benefit, but is not the defining optimization target.
+
 ## Visibility rule
 
 Only the selected public task prompt and normal repository content may
